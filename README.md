@@ -4,7 +4,6 @@
 
 - 💼 케이웨더 플랫폼개발팀 (2022.08 ~ 2026.07) — 기상·IoT 데이터 수집/처리 파이프라인, MLOps, 푸시 시스템 개발·운영
 - 🤖 두산 ROKEY 로보틱스 과정 (2026.07 ~ 2026.12) — ROS 2 / Nav2 / Isaac Sim 기반 로봇 프로젝트 3건
-- ✍️ Blog: [velog.io/@tastestar](https://velog.io/@tastestar)
 
 ---
 
