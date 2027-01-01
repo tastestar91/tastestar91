@@ -14,7 +14,7 @@
 | [**ArtI**](https://github.com/ROKEY-10-Arti/arti) | TurtleBot4 2대 기반 자율주행 미술관 안내 로봇 (8인 팀) | AMR 주행·제어 | ROS 2 Jazzy, Nav2, AMCL, DWA, YOLO Pose |
 | [**CN7 휠 조립 셀 (PitStop)**](https://github.com/ROKEY-10-C1/PitStop) | Isaac Sim 5.1 자동차 휠 조립 공정 시뮬레이션 | AMR 이송·셀 시퀀서 연동 | Isaac Sim, ROS 2 Action, Nav2, YOLO11, PostgreSQL, MinIO |
 | [**Labper**](https://github.com/tastestar91/labper) | 두산 M0609 협동로봇 시약 배합 자동화 (4인 팀) | 프론트엔드·백엔드, DB, 제어 알고리즘 | ROS 2, FastAPI, WebSocket, Three.js, PostgreSQL |
-| [**2R_D2**](https://github.com/LeeSeongJinn/2R_D2) | 두산 M0609 기반 시선 추적·음성 요청 환자 일상 보조 로봇팔 | SmolVLA, 프론트엔드·백엔드, 전체 아키텍처 구성 | ROS 2, SmolVLA, FastAPI, PostgreSQL, MinIO |
+| [**2R_D2**](https://github.com/LeeSeongJinn/2R_D2) | 두산 M0609 기반 시선 추적·음성 요청 환자 일상 보조 로봇팔 (4인 팀) | SmolVLA, 프론트엔드·백엔드, 전체 아키텍처 구성 | ROS 2, SmolVLA, FastAPI, PostgreSQL, MinIO |
 
 ## 💼 Work (케이웨더, 비공개 코드)
 
